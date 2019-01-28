@@ -2,9 +2,13 @@
 
 <details>
   <summary>**[[Editor]]**</summary>
-  **<p>
-    [[Invite-place-owners]]
-  </p>**
+  **[[Invite-place-owners]]**
+    * [[Install]]
+    * [[Start]]
+    * [[FAQ|Frequently-asked-questions]]
+    * [[Configuration]]
+    * [[Commands|Command-reference]]
+    * [[Permissions]]
 </details>
 <details>
   <summary>Admin</summary>
