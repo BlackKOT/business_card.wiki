@@ -1,8 +1,8 @@
-## User Manual
+### User Manual
 
-**[[Admin]]**
+**## [[Admin]]**
 
- * [[Refresh data]]
+ * [[Create account]]
 
 **[[Editor]]**
 
