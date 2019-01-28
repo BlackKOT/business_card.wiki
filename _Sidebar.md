@@ -1,73 +1,11 @@
-**Getting Started**
+***User Manual***
 
+** [[Admin]]
 
+* [[Refresh data]]
 
-* [[Install]]
+** [[Editor]]
 
-* [[Start]]
+* [[Send invite to owner ]] **-new-**
 
-* [[FAQ|Frequently-asked-questions]]
-
-* [[Configuration]]
-
-* [[Commands|Command-reference]]
-
-* [[Permissions]]
-
-
-
-**[[Skills]]**
-
-
-
-* [[Acrobatics]]
-
-* [[Alchemy]]
-
-* [[Archery]]
-
-* [[Axes]]
-
-* [[Excavation]]
-
-* [[Fishing]]
-
-* [[Herbalism]]
-
-* [[Mining]]
-
-* [[Repair]]
-
-* [[Mining]]
-
-* [[Swords]]
-
-* [[Taming]]
-
-* [[Unarmed]]
-
-* [[Woodcutting]]
-
-
-
-**Child Skills**
-
-* [[Salvage]] **-new-**
-
-* [[Smelting]]
-
-
-
-**Other**
-
-
-
-* [[Diminished Returns|Diminished-Returns]]
-
-* [[Party]]
-
-* [[Chimaera Wing|Chimaera-Wing]]
-
-* [[Hardcore]]
-
-* [[Credits]]
+** [[FAQ|Frequently-asked-questions]]
