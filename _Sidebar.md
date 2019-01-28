@@ -1,6 +1,6 @@
 ### User Manual
 
-**## [[Admin]]**
+## **[[Admin]]**
 
  * [[Create account]]
 
