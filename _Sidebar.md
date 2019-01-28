@@ -1,7 +1,7 @@
 ## User Manual
 
 <details>
-  <summary>Editor</summary>
+  <summary>**[[Editor]]**</summary>
   <p>
     [[Invite-place-owners]]**-new-**
   </p>
