@@ -1,9 +1,73 @@
-<details> ### <summary> stuff with *mark* **down**</summary><p>
+**Getting Started**
 
-## _formatted_ **heading** with [a](link)
 
----
-{{standard 3-backtick code block omitted from here due to escaping issues}}
----
 
-</p></details>
+* [[Install]]
+
+* [[Start]]
+
+* [[FAQ|Frequently-asked-questions]]
+
+* [[Configuration]]
+
+* [[Commands|Command-reference]]
+
+* [[Permissions]]
+
+
+
+**[[Skills]]**
+
+
+
+* [[Acrobatics]]
+
+* [[Alchemy]]
+
+* [[Archery]]
+
+* [[Axes]]
+
+* [[Excavation]]
+
+* [[Fishing]]
+
+* [[Herbalism]]
+
+* [[Mining]]
+
+* [[Repair]]
+
+* [[Mining]]
+
+* [[Swords]]
+
+* [[Taming]]
+
+* [[Unarmed]]
+
+* [[Woodcutting]]
+
+
+
+**Child Skills**
+
+* [[Salvage]] **-new-**
+
+* [[Smelting]]
+
+
+
+**Other**
+
+
+
+* [[Diminished Returns|Diminished-Returns]]
+
+* [[Party]]
+
+* [[Chimaera Wing|Chimaera-Wing]]
+
+* [[Hardcore]]
+
+* [[Credits]]
