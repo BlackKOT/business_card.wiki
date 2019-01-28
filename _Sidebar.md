@@ -1,11 +1,11 @@
-### User Manual
+# User Manual
 
 ## **[[Admin]]**
 
  * [[Create account]]
 
-**[[Editor]]**
+## **[[Editor]]**
 
  * [[Send invite to owner ]] **-new-**
 
-**[[FAQ|Frequently-asked-questions]]**
+## **[[FAQ|Frequently-asked-questions]]**
