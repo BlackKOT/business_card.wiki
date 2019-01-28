@@ -10,7 +10,7 @@ Welcome. This is a very brief installation guide for server administrators who w
 Grab the jar.
 Place it in your plugins folder like so:  
 
-[[public/images/web-app-theme/avatar.png|Installing is fun and easy!]]  
+![Kiku](public/images/web-app-theme/avatar.png)
 
 ---
 
