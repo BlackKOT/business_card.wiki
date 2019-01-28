@@ -1,83 +1,12 @@
 ## User Manual
 
 <details>
-  <summary>Invite place owners</summary>
+  <summary>Editor</summary>
   <p>
-    [[Install]]
+    [[Invite-place-owners]]**-new-**
+  </p>
+  <summary>Admin</summary>
+  <p>
+    [[Delete-All-Users]]**-new-**
   </p>
 </details>
-
-
-**Getting Started**
-
-
-
-* [[Install]]
-
-* [[Start]]
-
-* [[FAQ|Frequently-asked-questions]]
-
-* [[Configuration]]
-
-* [[Commands|Command-reference]]
-
-* [[Permissions]]
-
-
-
-**[[Skills]]**
-
-
-
-* [[Acrobatics]]
-
-* [[Alchemy]]
-
-* [[Archery]]
-
-* [[Axes]]
-
-* [[Excavation]]
-
-* [[Fishing]]
-
-* [[Herbalism]]
-
-* [[Mining]]
-
-* [[Repair]]
-
-* [[Mining]]
-
-* [[Swords]]
-
-* [[Taming]]
-
-* [[Unarmed]]
-
-* [[Woodcutting]]
-
-
-
-**Child Skills**
-
-* [[Salvage]] **-new-**
-
-* [[Smelting]]
-
-
-
-**Other**
-
-
-
-* [[Diminished Returns|Diminished-Returns]]
-
-* [[Party]]
-
-* [[Chimaera Wing|Chimaera-Wing]]
-
-* [[Hardcore]]
-
-* [[Credits]]
