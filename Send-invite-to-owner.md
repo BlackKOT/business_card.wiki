@@ -9,7 +9,7 @@ Welcome. This is a very brief installation guide for server administrators who w
 ## Step 2
 Grab the jar.
 Place it in your plugins folder like so:  
-[[/app/assets/images/our_baggage_new.gif|Installing is fun and easy!]]  
+[[/images/web-app-theme/avatar.png|Installing is fun and easy!]]  
 
 ---
 
