@@ -1,11 +1,11 @@
 ## User Manual
 
-** [[Admin]] **
+**[[Admin]]**
 
  * [[Refresh data]]
 
-** [[Editor]] **
+**[[Editor]]**
 
  * [[Send invite to owner ]] **-new-**
 
-** [[FAQ|Frequently-asked-questions]] **
+**[[FAQ|Frequently-asked-questions]]**
